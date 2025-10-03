@@ -1,7 +1,7 @@
 import React from 'react';
 import { Building, HardHat, Wrench, CheckCircle } from 'lucide-react';
-import { useLanguage } from '../hooks/useLanguage';
 import { t } from '../translations';
+import { useLanguage } from '../contexts/LanguageContext';
 
 const Realizations = () => {
   const { language } = useLanguage();

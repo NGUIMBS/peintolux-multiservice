@@ -1,7 +1,7 @@
 import React from 'react';
 import { MapPin, Phone, Mail, Facebook, Linkedin, Twitter } from 'lucide-react';
-import { useLanguage } from '../hooks/useLanguage';
 import { t } from '../translations';
+import { useLanguage } from '../contexts/LanguageContext';
 
 const Footer = () => {
   const { language } = useLanguage();

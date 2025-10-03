@@ -1,7 +1,7 @@
 import React from 'react';
 import { Target, Lightbulb, Users } from 'lucide-react';
-import { useLanguage } from '../hooks/useLanguage';
 import { t } from '../translations';
+import { useLanguage } from '../contexts/LanguageContext';
 
 const Leadership = () => {
   const { language } = useLanguage();

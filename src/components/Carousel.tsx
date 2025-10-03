@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { ChevronLeft, ChevronRight } from 'lucide-react';
-import { useLanguage } from '../hooks/useLanguage';
 import { t } from '../translations';
+import { useLanguage } from '../contexts/LanguageContext';
 
 const Carousel = () => {
   const { language } = useLanguage();

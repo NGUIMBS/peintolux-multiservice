@@ -1,7 +1,7 @@
 import React from 'react';
 import { Users, HardHat } from 'lucide-react';
-import { useLanguage } from '../hooks/useLanguage';
 import { t } from '../translations';
+import { useLanguage } from '../contexts/LanguageContext';
 
 const Teams = () => {
   const { language } = useLanguage();

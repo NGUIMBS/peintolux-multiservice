@@ -1,7 +1,7 @@
 import React from 'react';
 import { Calendar, Users, Award, TrendingUp } from 'lucide-react';
-import { useLanguage } from '../hooks/useLanguage';
 import { t } from '../translations';
+import { useLanguage } from '../contexts/LanguageContext';
 
 export default function History() {
   const { language } = useLanguage();
